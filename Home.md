@@ -6,6 +6,9 @@ Technologies Used (installation) [environment]:
 * Python 3.4 `apt-get install python3`
 * Pip `apt-get install python3-pip`
 * Django 1.6 `pip3 install django`
+* Easy PDF `pip3 install django-easy-pdf`
+* South `pip3 install south`
+* Math Filters `pip3 install django-mathfilters`
 * Pillow `pip3 install pillow`
 * Bootstrap2/3 (in repo)
 * Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker`
