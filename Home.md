@@ -9,6 +9,10 @@ Technologies Used (installation) [environment]:
 * Easy PDF `pip3 install django-easy-pdf`
 * South `pip3 install south`
 * Math Filters `pip3 install django-mathfilters`
+* ReportLabs `pip3 install reportlab`
+* html5lib `pip3 install html5lib`
+* xhtml2pdf `pip3 install xhtml2pdf`
+    * update xhtml2pdf from python2 to python3
 * Pillow `pip3 install pillow`
 * Bootstrap2/3 (in repo)
 * Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker`
