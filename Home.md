@@ -28,8 +28,10 @@ Technologies Used (installation) [environment]:
 
 Devl deployment:
 * Create directory for project `mkdir PerfectArchOrthoticsDevl`
+* `cd PerfectArchOrthoticsDevl`
 * Create environment file `touch devl`
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
+* `cd PerfectArchOrthotics`
 * `./sync.sh`
 * `./run.sh `
 
@@ -40,9 +42,12 @@ Prod/Test deployment:
     * Create django user `CREATE USER <user> WITH PASSWORD '<password>';`
     * Grant privileges to django user `GRANT ALL PRIVILEGES ON database <database> TO <user>;`
 * Create directory for websites `mkdir public_html`
+* `cd public_html`
 * Create directory for project `mkdir <url>`
+* `cd <url>`
 * Create environment file `touch <environment>`
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
+* `cd PerfectArchOrthotics`
 * `./sync.sh` (THIS WILL RUN THE POPULATE SCRIPT)
     * If you do not want to run populate script, then run `python3 manage.py syncdb`
 * `python3 manage.py collectstatic`
