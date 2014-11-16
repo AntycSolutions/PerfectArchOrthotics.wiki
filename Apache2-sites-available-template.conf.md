@@ -1,0 +1,25 @@
+    <VirtualHost *:80>
+        ServerName <url>
+        ServerAlias <url>
+
+        Alias /favicon.ico /home/<user>/public_html/<url>/PerfectArchOrthotics/static/favicon.ico
+
+        Alias /media/ /home/<user>/public_html/<url>/PerfectArchOrthotics/media/
+        Alias /static/ /home/<user>/public_html/<url>/PerfectArchOrthotics/static/
+
+        <Directory /home/<user>/public_html/<url>/PerfectArchOrthotics/static>
+            Require all granted
+        </Directory>
+        <Directory /home/<user>/public_html/<url>/PerfectArchOrthotics/media>
+            Require all granted
+        </Directory>
+
+        WSGIScriptAlias / /home/<user/public_html/<url>/PerfectArchOrthotics/perfect_arch_orthotics/wsgi.py
+        WSGIDaemonProcess <url>
+        WSGIProcessGroup <url>
+        <Directory /home/<user>/public_html/<url>/PerfectArchOrthotics/perfect_arch_orthotics>
+        <Files wsgi.py>
+            Require all granted
+        </Files>
+        </Directory>
+    </Virtualhost>
