@@ -13,7 +13,7 @@ Technologies Used (installation) [environment]:
 * Easy PDF `pip3 install django-easy-pdf`
 * html5lib `pip3 install html5lib`
 * xhtml2pdf `pip3 install xhtml2pdf`
-    * update xhtml2pdf from python2 to python3
+    * update xhtml2pdf from python2 to python3, see [new repo](http://github.com/AntycSolutions/xhtml2pdf)
 * Bootstrap2/3 (in repo)
 * Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker`
 * SQLite (comes with django) [devl]
