@@ -39,8 +39,8 @@ Prod/Test deployment:
 * Create PostgreSQL database
     * Login with user postgres, run postgresql `psql`
     * Create perfectarchorthotics database `CREATE DATABASE <database>;`
-    * Create django user `CREATE USER <user> WITH PASSWORD '<password>';`
-    * Grant privileges to django user `GRANT ALL PRIVILEGES ON database <database> TO <user>;`
+    * Create django user `CREATE USER <djangouser> WITH PASSWORD '<password>';`
+    * Grant privileges to django user `GRANT ALL PRIVILEGES ON database <database> TO <djangouser>;`
 * Create directory for websites `mkdir public_html`
 * `cd public_html`
 * Create directory for project `mkdir <url>`
@@ -51,11 +51,11 @@ Prod/Test deployment:
 * `./sync.sh` (THIS WILL RUN THE POPULATE SCRIPT)
     * If you do not want to run populate script, then run `python3 manage.py syncdb`
 * `python3 manage.py collectstatic`
-* Create Apache2/sites-available/\<name>.conf
-* `a2ensite <name>`
+* Create `apache2/sites-available/<url>.conf`
+* `a2ensite <url>`
 * `service apache2 restart`
 
 PostgreSQL:
 * `create database <database>;`
-* `create user <user> with password '<passwd>';`
-* `grant all privileges on database <database> to <user>;`
+* `create user <djangouser> with password '<password>';`
+* `grant all privileges on database <database> to <djangouser>;`
