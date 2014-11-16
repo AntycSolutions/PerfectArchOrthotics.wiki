@@ -50,6 +50,8 @@ Prod/Test deployment:
 * `cd PerfectArchOrthotics`
 * `./sync.sh` (THIS WILL RUN THE POPULATE SCRIPT)
     * If you do not want to run populate script, then run `python3 manage.py syncdb`
+* Enable user uploads via apache user `chown -R www-data media/`
+* Enable user uploads via apache user `chgrp -R www-data media/`
 * `python3 manage.py collectstatic`
 * Create `apache2/sites-available/<url>.conf` See [wiki page](https://github.com/AntycSolutions/PerfectArchOrthotics/wiki/Apache2-sites-available-template.conf) for content
 * `a2ensite <url>`
