@@ -51,7 +51,7 @@ Prod/Test deployment:
 * `./sync.sh` (THIS WILL RUN THE POPULATE SCRIPT)
     * If you do not want to run populate script, then run `python3 manage.py syncdb`
 * `python3 manage.py collectstatic`
-* Create `apache2/sites-available/<url>.conf`
+* Create `apache2/sites-available/<url>.conf` See [wiki page](https://github.com/AntycSolutions/PerfectArchOrhotics/wiki/Apache2-sites-available-template.conf) for content
 * `a2ensite <url>`
 * `service apache2 restart`
 
