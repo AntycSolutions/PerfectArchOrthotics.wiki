@@ -14,7 +14,7 @@
             Require all granted
         </Directory>
 
-        WSGIScriptAlias / /home/<user/public_html/<url>/PerfectArchOrthotics/perfect_arch_orthotics/wsgi.py
+        WSGIScriptAlias / /home/<user>/public_html/<url>/PerfectArchOrthotics/perfect_arch_orthotics/wsgi.py
         WSGIDaemonProcess <url>
         WSGIProcessGroup <url>
         <Directory /home/<user>/public_html/<url>/PerfectArchOrthotics/perfect_arch_orthotics>
