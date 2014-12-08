@@ -51,7 +51,7 @@ Prod/Test deployment:
 * `cd PerfectArchOrthotics`
 * Update `<environment>_settings.py` from file
 * `./sync.sh` (THIS WILL RUN THE POPULATE SCRIPT)
-    * If you do not want to run populate script, then run `python3 manage.py syncdb`
+    * If you do not want to run populate script, then run `python3 manage.py makemigrations; python3 manage.py migrate`
 * Enable user uploads via apache user `chown -R www-data media/`
 * Enable user uploads via apache user `chgrp -R www-data media/`
 * `python3 manage.py collectstatic`
