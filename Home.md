@@ -3,6 +3,7 @@ Welcome to the PerfectArchOrthotics wiki!
 Technologies Used (installation) [environment]:
 * Windows Azure [test/prod]
 * Ubuntu 14.04 [test/prod]
+* Git (apt-get install git)
 * Python 3.4 `apt-get install python3`
 * Pip `apt-get install python3-pip`
 * Django 1.6 `pip3 install django`
@@ -24,7 +25,6 @@ Technologies Used (installation) [environment]:
     * `# stop warning on apache2 restart`<br>
        `ServerName localhost`
 * Mod_WSGI 3.4 `apt-get install apache2-mpm-worker; apt-get install apache2-threaded-dev; apt-get install libapache2-mod-wsgi-py3` [test/prod]
-* Git (apt-get install git)
 
 Devl deployment:
 * Create directory for project `mkdir PerfectArchOrthoticsDevl`
