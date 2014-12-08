@@ -2,7 +2,7 @@
         ServerName <url>
         ServerAlias <url>
 
-        Alias /favicon.ico /home/<user>/public_html/<url>/PerfectArchOrthotics/static/favicon.ico
+        Alias /favicon.ico /home/<user>/public_html/<url>/PerfectArchOrthotics/static/PerfectArchLogo.jpg
 
         Alias /media/ /home/<user>/public_html/<url>/PerfectArchOrthotics/media/
         Alias /static/ /home/<user>/public_html/<url>/PerfectArchOrthotics/static/
