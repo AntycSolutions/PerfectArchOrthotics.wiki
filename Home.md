@@ -32,7 +32,7 @@ Devl deployment:
 * Create environment file `touch devl`
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * `cd PerfectArchOrthotics`
-* update `<environment>_settings.py` from file
+* Update `<environment>_settings.py` from file
 * `./sync.sh`
 * `./run.sh `
 
@@ -49,7 +49,7 @@ Prod/Test deployment:
 * Create environment file `touch <environment>`
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * `cd PerfectArchOrthotics`
-* update `<environment>_settings.py` from file
+* Update `<environment>_settings.py` from file
 * `./sync.sh` (THIS WILL RUN THE POPULATE SCRIPT)
     * If you do not want to run populate script, then run `python3 manage.py syncdb`
 * Enable user uploads via apache user `chown -R www-data media/`
