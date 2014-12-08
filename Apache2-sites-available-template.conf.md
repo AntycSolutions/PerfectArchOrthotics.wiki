@@ -1,6 +1,7 @@
     <VirtualHost *:80>
         ServerName <url>
         ServerAlias <url>
+        ServerAdmin <admin@email>
 
         Alias /favicon.ico /home/<user>/public_html/<url>/PerfectArchOrthotics/static/PerfectArchLogo.jpg
 
