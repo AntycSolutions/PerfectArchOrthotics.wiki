@@ -7,7 +7,7 @@ Technologies Used (installation) [environment]:
 * Pip `apt-get install python3-pip`
 * Django 1.6 `pip3 install django`
 * South `pip3 install south`
-* Math Filters `pip3 install django-mathfilters`
+// Removed * Math Filters `pip3 install django-mathfilters`
 * Pillow `pip3 install pillow`
 * ReportLabs `pip3 install reportlab`
 * Easy PDF `pip3 install django-easy-pdf`
