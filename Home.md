@@ -63,5 +63,5 @@ PostgreSQL:
 * `create database <database>;`
 * `create user <djangouser> with password '<password>';`
 * `grant all privileges on database <database> to <djangouser>;`
-* `psql -U <djangouser> -d <database> -h localhost -W`;
-* `drop database <database>`;
+* `psql -U <djangouser> -d <database> -h localhost -W;`
+* `drop database <database>;`
