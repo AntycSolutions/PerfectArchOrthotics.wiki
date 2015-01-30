@@ -11,6 +11,7 @@ Technologies Used (installation) [environment]:
 * // Removed, moved math from template to views // Math Filters `pip3 install django-mathfilters`
 * libjpeg-dev `apt-get install libjpeg-dev` // Must be done before Pillow
 * Pillow `pip3 install pillow`
+* piexif `pip3 install --pre piexif`
 * ReportLabs `pip3 install reportlab`
 * Easy PDF `pip3 install django-easy-pdf`
 * html5lib `pip3 install html5lib`
