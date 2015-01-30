@@ -9,6 +9,7 @@ Technologies Used (installation) [environment]:
 * Django 1.6 `pip3 install django`
 * // Removed, Django 1.7 has migrations // South `pip3 install south`
 * // Removed, moved math from template to views // Math Filters `pip3 install django-mathfilters`
+* libjpeg-dev `apt-get install libjpeg-dev` // Must be done before Pillow
 * Pillow `pip3 install pillow`
 * ReportLabs `pip3 install reportlab`
 * Easy PDF `pip3 install django-easy-pdf`
