@@ -13,9 +13,9 @@ Technologies Used (installation) [environment]:
 * libjpeg-dev `apt-get install libjpeg-dev` // Must be done before Pillow
 * Pillow `pip3 install pillow`
 * piexif `pip3 install --pre piexif`
-* ReportLabs `pip3 install reportlab`
+* // Comes with xhtml2pdf // ReportLabs `pip3 install reportlab`
 * Easy PDF `pip3 install django-easy-pdf`
-* html5lib `pip3 install html5lib`
+* // Comes with xhtml2pdf // html5lib `pip3 install html5lib`
 * xhtml2pdf `pip3 install xhtml2pdf`
     * update xhtml2pdf from python2 to python3, see [new repo](http://github.com/AntycSolutions/xhtml2pdf)
 * Bootstrap2/3 (in repo)
