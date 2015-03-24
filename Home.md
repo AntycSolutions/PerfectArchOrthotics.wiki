@@ -5,8 +5,8 @@ Technologies Used (installation) [environment]:
 * Ubuntu 14.04 [test/prod]
 * Git (apt-get install git)
 * Python 3.4 `apt-get install python3`
-* Pip `apt-get install python3-pip`
-* Django 1.6 `pip3 install django`
+* // Removed, Python 3.4+ has pip // Pip `apt-get install python3-pip`
+* Django 1.7 `pip3 install django==1.7.7`
 * // Removed, Django 1.7 has migrations // South `pip3 install south`
 * // Removed, moved math from template to views // Math Filters `pip3 install django-mathfilters`
 * django ajax selects `pip3 install django-ajax-selects`
