@@ -33,7 +33,7 @@ Devl deployment:
 * Create directory for project `mkdir PerfectArchOrthoticsDevl`
 * `cd PerfectArchOrthoticsDevl`
 * Create environment file `touch devl`
-* create backups folder `mkdir backups`
+* Create backups folder `mkdir backups`
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * `cd PerfectArchOrthotics`
 * Update `<environment>_settings.py` from file
@@ -51,8 +51,10 @@ Prod/Test deployment:
 * Create directory for project `mkdir <url>`
 * `cd <url>`
 * Create environment file `touch <environment>`
-* create backups folder `mkdir backups`
+* Create backups folder `mkdir backups`
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
+* Create backup cron `crontab -e`
+    * Add the line `0 1 * * * /home/<user>/public_html/<url>/PerfectArchOrthotics/backup.sh`
 * `cd PerfectArchOrthotics`
 * Update `<environment>_settings.py` from file
 * `./sync.sh` (THIS WILL RUN THE POPULATE SCRIPT)
