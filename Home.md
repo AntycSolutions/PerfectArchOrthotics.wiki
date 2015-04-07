@@ -33,6 +33,7 @@ Devl deployment:
 * Create directory for project `mkdir PerfectArchOrthoticsDevl`
 * `cd PerfectArchOrthoticsDevl`
 * Create environment file `touch devl`
+* create backups folder `mkdir backups`
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * `cd PerfectArchOrthotics`
 * Update `<environment>_settings.py` from file
@@ -50,6 +51,7 @@ Prod/Test deployment:
 * Create directory for project `mkdir <url>`
 * `cd <url>`
 * Create environment file `touch <environment>`
+* create backups folder `mkdir backups`
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * `cd PerfectArchOrthotics`
 * Update `<environment>_settings.py` from file
