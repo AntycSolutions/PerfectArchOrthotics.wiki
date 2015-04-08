@@ -1,6 +1,6 @@
     <VirtualHost *:80>
         ServerName <url>
-        ServerAlias <url>
+        ServerAlias <url> <www url> <wildcard url> <cloud url> <ip>
         ServerAdmin <admin@email>
 
         Alias /favicon.ico /home/<user>/public_html/<url>/PerfectArchOrthotics/static/PerfectArchLogo.jpg
