@@ -1,7 +1,29 @@
     <VirtualHost *:80>
         ServerName <url>
-        ServerAlias <url> <www url> <wildcard url> <cloud url> <ip>
-        ServerAdmin <admin@email>
+        ServerAlias <url> *.<url> <cloud url> <ip>
+        ServerAdmin <email>
+
+        Redirect permanent / https://<url>/
+    </Virtualhost>
+
+    <VirtualHost *:443>
+        # SSL
+        <ssl>
+
+        # HSTS
+        <hsts>
+
+        # Wildcard subdomain redirect
+        RewriteEngine On
+        RewriteCond %{HTTP_HOST} <url> [OR]
+        RewriteCond %{HTTP_HOST} <ip> [OR]
+        RewriteCond %{HTTP_HOST} <cloud url>
+        RewriteCond %{HTTPS} =on
+        RewriteRule (.*) https://<url>/ [R=301,L]
+
+        ServerName <url>
+        ServerAlias <url>
+        ServerAdmin <email>
 
         Alias /favicon.ico /home/<user>/public_html/<url>/PerfectArchOrthotics/static/PerfectArchLogo.jpg
 
