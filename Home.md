@@ -28,6 +28,8 @@ Technologies Used (installation) [environment]:
     * `# stop warning on apache2 restart`<br>
        `ServerName localhost`
 * Mod_WSGI 3.4 `apt-get install apache2-mpm-worker; apt-get install apache2-threaded-dev; apt-get install libapache2-mod-wsgi-py3` [test/prod]
+* postfix `apt-get install postfix`
+    * to deliver cron messages
 
 Devl deployment:
 * Create directory for project `mkdir PerfectArchOrthoticsDevl`
