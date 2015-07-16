@@ -57,7 +57,7 @@ Test deployment:
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * Create backup cron `crontab -e`
     * Add the lines `# Every day at 1 AM`
-`0 1 * * * /home/<user>/public_html/<url>/PerfectArchOrthotics/backup.sh`
+    `0 1 * * * /home/<user>/public_html/<url>/PerfectArchOrthotics/backup.sh`
 * `cd PerfectArchOrthotics`
 * Update `<environment>_settings.py` from file
 * `./sync.sh`
