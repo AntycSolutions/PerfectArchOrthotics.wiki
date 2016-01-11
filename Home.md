@@ -45,6 +45,7 @@ Devl deployment:
 * `cd PerfectArchOrthotics`
 * Update `<environment>_settings.py` from file
 * `./sync.sh`
+* Create a CreditDivisor (value=150, created=date.min)
 * `./run.sh `
 
 Test deployment:
@@ -72,6 +73,7 @@ Test deployment:
 * Update `<environment>_settings.py` from file
 * `./sync.sh`
     * Alternate: `python3 manage.py makemigrations; python3 manage.py migrate; python3 manage.py createsuperuser`
+* Create a CreditDivisor (value=150, created=date.min)
 * Enable user uploads via apache user `chown -R www-data media/`
 * Enable user uploads via apache user `chgrp -R www-data media/`
 * `python3 manage.py collectstatic`
@@ -104,6 +106,7 @@ Prod deployment:
 * Update `<environment>_settings.py` from file
 * `./sync.sh`
     * Alternate: `python3 manage.py makemigrations; python3 manage.py migrate; python3 manage.py createsuperuser`
+* Create a CreditDivisor (value=150, created=date.min)
 * Enable user uploads via apache user `chown -R www-data media/`
 * Enable user uploads via apache user `chgrp -R www-data media/`
 * `python3 manage.py collectstatic`
