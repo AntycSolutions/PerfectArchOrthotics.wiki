@@ -6,7 +6,7 @@ Technologies Used (installation) [environment]:
 * Git (apt-get install git)
 * Python 3.4 `apt-get install python3`
 * // Removed, Python 3.4+ has pip // Pip `apt-get install python3-pip`
-* Django 1.7 `pip3 install django==1.7.7`
+* Django 1.8 `pip3 install django==1.8.8`
 * // Removed, Django 1.7 has migrations // South `pip3 install south`
 * // Removed, moved math from template to views // Math Filters `pip3 install django-mathfilters`
 * django ajax selects `pip3 install django-ajax-selects`
