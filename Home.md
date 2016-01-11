@@ -32,11 +32,11 @@ Technologies Used (installation) [environment]:
     * to deliver cron messages
 
 Devl deployment:
-* Get <site packages dir>
+* Get \<site packages dir>
     * `import site; site.getsitepackages()`
-* Create <custom site packages dir> somewhere else
-* Create file `antyc.pth` in <site packages dir> with content: <custom site packages dir>
-* Clone https://github.com/AntycSolutions/Utils into <custom site packages dir>/utils/
+* Create \<custom site packages dir> somewhere else
+* Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
+* Clone https://github.com/AntycSolutions/Utils into \<custom site packages dir>/utils/
 * Create directory for project `mkdir PerfectArchOrthoticsDevl`
 * `cd PerfectArchOrthoticsDevl`
 * Create environment file `touch devl`
@@ -49,11 +49,11 @@ Devl deployment:
 * `./run.sh `
 
 Test deployment:
-* Get <site packages dir>
+* Get \<site packages dir>
     * `import site; site.getsitepackages()`
-* Create <custom site packages dir> somewhere else
-* Create file `antyc.pth` in <site packages dir> with content: <custom site packages dir>
-* Clone https://github.com/AntycSolutions/Utils into <custom site packages dir>/utils/
+* Create \<custom site packages dir> somewhere else
+* Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
+* Clone https://github.com/AntycSolutions/Utils into \<custom site packages dir>/utils/
 * Create PostgreSQL database
     * Login with user postgres, run postgresql `psql`
     * Create perfectarchorthotics database `CREATE DATABASE <database>;`
@@ -82,11 +82,11 @@ Test deployment:
 * `service apache2 restart`
 
 Prod deployment:
-* Get <site packages dir>
+* Get \<site packages dir>
     * `import site; site.getsitepackages()`
-* Create <custom site packages dir> somewhere else
-* Create file `antyc.pth` in <site packages dir> with content: <custom site packages dir>
-* Clone https://github.com/AntycSolutions/Utils into <custom site packages dir>/utils/
+* Create \<custom site packages dir> somewhere else
+* Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
+* Clone https://github.com/AntycSolutions/Utils into \<custom site packages dir>/utils/
 * Create PostgreSQL database
     * Login with user postgres, run postgresql `psql`
     * Create perfectarchorthotics database `CREATE DATABASE <database>;`
