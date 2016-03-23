@@ -19,7 +19,7 @@ TODO: make requirements.txt
 if isinstance(dest, io.BytesIO):
     data = data.encode("utf-8")
 ```
-* Bootstrap2/3 (in repo)
+* Bootstrap 3 (in repo)
 * Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker==2.2.3`*
 * Crispy Forms `pip3 install django-crispy-forms==1.6.0`*
 * Debug Toolbar `pip3 install django-debug-toolbar` [devl]*
