@@ -1,25 +1,30 @@
 Welcome to the PerfectArchOrthotics wiki!
 
 Technologies Used (installation) [environment]:
+TODO: make requirements.txt
 * Windows Azure [test/prod]
 * Ubuntu 14.04 [test/prod]
 * Git (apt-get install git)
 * Python 3.4 `apt-get install python3`
-* // Removed, Python 3.4+ has pip // Pip `apt-get install python3-pip`
-* Django 1.8 `pip3 install django==1.8.8`
-* // Removed, Django 1.7 has migrations // South `pip3 install south`
-* // Removed, moved math from template to views // Math Filters `pip3 install django-mathfilters`
-* django ajax selects `pip3 install django-ajax-selects`
-* libjpeg-dev `apt-get install libjpeg-dev` // Must be done before Pillow
-* Pillow `pip3 install pillow`
-* piexif `pip3 install --pre piexif`
-* // Comes with xhtml2pdf // ReportLabs `pip3 install reportlab`
-* Easy PDF `pip3 install django-easy-pdf`
-* // Comes with xhtml2pdf // html5lib `pip3 install html5lib`
-* xhtml2pdf `pip3 install xhtml2pdf`
-    * update xhtml2pdf from python2 to python3, see [new repo](http://github.com/AntycSolutions/xhtml2pdf)
+* Django 1.8 `pip3 install django==1.8.11`*
+* django ajax selects `pip3 install django-ajax-selects`*
+* libjpeg-dev `apt-get install libjpeg-dev` // Must be done before Pillow [test/prod]?
+* // Comes with xhtml2pdf // Pillow `pip3 install pillow`
+* piexif `pip3 install piexif`*
+* Easy PDF `pip3 install django-easy-pdf`*
+* xhtml2pdf `pip3 install --pre xhtml2pdf`* 
+    * ~~update xhtml2pdf from python2 to python3, see [new repo](http://github.com/AntycSolutions/xhtml2pdf)~~
+    * comment out line 181/182 in `document.py`
+```python
+if isinstance(dest, io.BytesIO):
+    data = data.encode("utf-8")
+```
 * Bootstrap2/3 (in repo)
-* Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker`
+* Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker`*
+* Crispy Forms `pip3 install django-crispy-forms`*
+* Debug Toolbar `pip3 install django-debug-toolbar` [devl]*
+* bpython-curses `pip install curses-2.2-cp34-none-win32.whl` [windows]
+* bpython `pip3 install bpython==0.14.2`
 * SQLite (comes with django) [devl]
 * PostgreSQL `apt-get install postgresql; passwd postgres` [test/prod]
 * Python-PostgreSQL Database Adapter `apt-get install python3-psycopg2` [test/prod]
@@ -28,7 +33,7 @@ Technologies Used (installation) [environment]:
     * `# stop warning on apache2 restart`<br>
        `ServerName localhost`
 * Mod_WSGI 3.4 `apt-get install apache2-mpm-worker; apt-get install apache2-threaded-dev; apt-get install libapache2-mod-wsgi-py3` [test/prod]
-* postfix `apt-get install postfix`
+* postfix `apt-get install postfix` [test/prod]
     * to deliver cron messages
 
 Devl deployment:
