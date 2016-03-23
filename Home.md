@@ -7,12 +7,12 @@ TODO: make requirements.txt
 * Git (apt-get install git)
 * Python 3.4 `apt-get install python3`
 * Django 1.8 `pip3 install django==1.8.11`*
-* django ajax selects `pip3 install django-ajax-selects`*
+* django ajax selects `pip3 install django-ajax-selects==1.4.3`*
 * libjpeg-dev `apt-get install libjpeg-dev` // Must be done before Pillow [test/prod]?
-* // Comes with xhtml2pdf // Pillow `pip3 install pillow`
-* piexif `pip3 install piexif`*
-* Easy PDF `pip3 install django-easy-pdf`*
-* xhtml2pdf `pip3 install --pre xhtml2pdf`* 
+* // Comes with xhtml2pdf // Pillow `pip3 install pillow==3.1.1`
+* piexif `pip3 install piexif==1.0.3`*
+* Easy PDF `pip3 install django-easy-pdf==0.1.0`*
+* xhtml2pdf `pip3 install --pre xhtml2pdf==0.1a1`* 
     * ~~update xhtml2pdf from python2 to python3, see [new repo](http://github.com/AntycSolutions/xhtml2pdf)~~
     * comment out line 181/182 in `document.py`
 ```python
@@ -20,8 +20,8 @@ if isinstance(dest, io.BytesIO):
     data = data.encode("utf-8")
 ```
 * Bootstrap2/3 (in repo)
-* Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker`*
-* Crispy Forms `pip3 install django-crispy-forms`*
+* Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker==2.2.3`*
+* Crispy Forms `pip3 install django-crispy-forms==1.6.0`*
 * Debug Toolbar `pip3 install django-debug-toolbar` [devl]*
 * bpython-curses `pip install curses-2.2-cp34-none-win32.whl` [windows]
 * bpython `pip3 install bpython==0.14.2`
