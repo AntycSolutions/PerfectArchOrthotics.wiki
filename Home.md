@@ -6,6 +6,7 @@ TODO: make requirements.txt
 * Ubuntu 14.04 [test/prod]
 * Git (apt-get install git)
 * Python 3.4 `apt-get install python3`
+* virtualenv `pip3 install virtualenv`
 * Django 1.8 `pip3 install django==1.8.11`*
 * django ajax selects `pip3 install django-ajax-selects==1.4.3`*
 * libjpeg-dev `apt-get install libjpeg-dev` // Must be done before Pillow [test/prod]?
@@ -23,8 +24,9 @@ if isinstance(dest, io.BytesIO):
 * Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker==2.2.3`*
 * Crispy Forms `pip3 install django-crispy-forms==1.6.0`*
 * Debug Toolbar `pip3 install django-debug-toolbar` [devl]*
-* bpython-curses `pip install curses-2.2-cp34-none-win32.whl` [windows]
+* bpython-curses `pip3 install curses-2.2-cp34-none-win32.whl` [windows]
 * bpython `pip3 install bpython==0.14.2`
+* pyreadline `pip3 install pyreadline` [windows]
 * SQLite (comes with django) [devl]
 * PostgreSQL `apt-get install postgresql; passwd postgres` [test/prod]
 * Python-PostgreSQL Database Adapter `apt-get install python3-psycopg2` [test/prod]
