@@ -37,6 +37,7 @@ if isinstance(dest, io.BytesIO):
 * Mod_WSGI 3.4 `apt-get install apache2-mpm-worker; apt-get install apache2-threaded-dev; apt-get install libapache2-mod-wsgi-py3` [test/prod]
 * postfix `apt-get install postfix` [test/prod]
     * to deliver cron messages
+* fail2ban `apt-get install fail2ban` [test/prod]
 
 Devl deployment:
 * Get \<site packages dir>
