@@ -12,13 +12,9 @@ Technologies Used [environment]:
 * // Comes with xhtml2pdf // Pillow `pip3 install pillow==3.1.1`
 * piexif `pip3 install piexif==1.0.3`
 * Easy PDF `pip3 install django-easy-pdf==0.1.0`
-* xhtml2pdf `pip3 install --pre xhtml2pdf==0.1a1`
-    * ~~update xhtml2pdf from python2 to python3, see [new repo](http://github.com/AntycSolutions/xhtml2pdf)~~
-    * comment out line 181/182 in `document.py`
-```python
-if isinstance(dest, io.BytesIO):
-    data = data.encode("utf-8")
-```
+* xhtml2pdf `pip3 install git+https://github.com/AntycSolutions/xhtml2pdf`
+    * Use forked version for python3 compatibility
+* django-utils `pip3 install git+https://github.com/AntycSolutions/Utils`
 * Bootstrap 3 (in repo)
 * Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker==2.2.3`
 * Crispy Forms `pip3 install django-crispy-forms==1.6.0`
@@ -43,7 +39,6 @@ Devl deployment:
     * `import site; site.getsitepackages()`
 * Create \<custom site packages dir> somewhere else
 * Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
-* Clone https://github.com/AntycSolutions/Utils into \<custom site packages dir>/utils/
 * Create directory for project `mkdir PerfectArchOrthoticsDevl`
 * `cd PerfectArchOrthoticsDevl`
 * Create environment file `touch devl`
@@ -60,7 +55,6 @@ Test deployment:
     * `import site; site.getsitepackages()`
 * Create \<custom site packages dir> somewhere else
 * Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
-* Clone https://github.com/AntycSolutions/Utils into \<custom site packages dir>/utils/
 * Create PostgreSQL database
     * Login with user postgres, run postgresql `psql`
     * Create perfectarchorthotics database `CREATE DATABASE <database>;`
@@ -93,7 +87,6 @@ Prod deployment:
     * `import site; site.getsitepackages()`
 * Create \<custom site packages dir> somewhere else
 * Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
-* Clone https://github.com/AntycSolutions/Utils into \<custom site packages dir>/utils/
 * Create PostgreSQL database
     * Login with user postgres, run postgresql `psql`
     * Create perfectarchorthotics database `CREATE DATABASE <database>;`
