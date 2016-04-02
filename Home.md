@@ -14,9 +14,10 @@ Technologies Used [environment]:
 * Easy PDF `pip3 install django-easy-pdf==0.1.0`
 * xhtml2pdf `pip3 install git+https://github.com/AntycSolutions/xhtml2pdf`
     * Use forked version for python3 compatibility
-* django-utils `pip3 install git+https://github.com/AntycSolutions/Utils`
+* django-utils `pip3 install git+https://github.com/AntycSolutions/utils`
 * Bootstrap 3 (in repo)
-* Bootstrap3 datetime picker `pip3 install django-bootstrap3-datetimepicker==2.2.3`
+* Bootstrap3 datetime picker `pip3 install git+https://github.com/AntycSolutions/django-bootstrap3-datetimepicker`
+    * Use forked version to add input focus causing datetimepicker to display
 * Crispy Forms `pip3 install django-crispy-forms==1.6.0`
 * Debug Toolbar `pip3 install django-debug-toolbar` [devl]
 * bpython-curses `pip3 install curses-2.2-cp34-none-win32.whl` [windows]
@@ -35,14 +36,15 @@ Technologies Used [environment]:
 * fail2ban `apt-get install fail2ban` [test/prod]
 
 Devl deployment:
-* Get \<site packages dir>
-    * `import site; site.getsitepackages()`
-* Create \<custom site packages dir> somewhere else
-* Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
+* // Get \<site packages dir>
+    * // `import site; site.getsitepackages()`
+* // Create \<custom site packages dir> somewhere else
+* // Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
 * Create directory for project `mkdir PerfectArchOrthoticsDevl`
 * `cd PerfectArchOrthoticsDevl`
 * Create environment file `touch devl`
 * Create backups folder `mkdir backups`
+* Create virtual environment
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * `cd PerfectArchOrthotics`
 * Update `<environment>_settings.py` from file
@@ -51,10 +53,10 @@ Devl deployment:
 * `./run.sh `
 
 Test deployment:
-* Get \<site packages dir>
-    * `import site; site.getsitepackages()`
-* Create \<custom site packages dir> somewhere else
-* Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
+* // Get \<site packages dir>
+    * // `import site; site.getsitepackages()`
+* // Create \<custom site packages dir> somewhere else
+* // Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
 * Create PostgreSQL database
     * Login with user postgres, run postgresql `psql`
     * Create perfectarchorthotics database `CREATE DATABASE <database>;`
@@ -66,6 +68,7 @@ Test deployment:
 * `cd <url>`
 * Create environment file `touch <environment>`
 * Create backups folder `mkdir backups`
+* Create virtual environment
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * Create backup cron `crontab -e`
     * Add the lines `# Every day at 1 AM`
@@ -83,10 +86,10 @@ Test deployment:
 * `service apache2 restart`
 
 Prod deployment:
-* Get \<site packages dir>
-    * `import site; site.getsitepackages()`
-* Create \<custom site packages dir> somewhere else
-* Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
+* // Get \<site packages dir>
+    * // `import site; site.getsitepackages()`
+* // Create \<custom site packages dir> somewhere else
+* // Create file `antyc.pth` in \<site packages dir> with content: \<custom site packages dir>
 * Create PostgreSQL database
     * Login with user postgres, run postgresql `psql`
     * Create perfectarchorthotics database `CREATE DATABASE <database>;`
@@ -98,6 +101,7 @@ Prod deployment:
 * `cd <url>`
 * Create environment file `touch <environment>`
 * Create backups folder `mkdir backups`
+* Create virtual environment
 * `git clone https://github.com/AntycSolutions/PerfectArchOrthotics`
 * Create backup cron `crontab -e`
     * Add the lines `# Every day at 1 AM`
