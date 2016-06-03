@@ -34,6 +34,8 @@ Technologies Used [environment]:
 * postfix `apt-get install postfix` [test/prod]
     * to deliver cron messages
 * fail2ban `apt-get install fail2ban` [test/prod]
+* django-pipeline==1.6.8
+* yuglify via npm
 
 Devl deployment:
 * // Get \<site packages dir>
