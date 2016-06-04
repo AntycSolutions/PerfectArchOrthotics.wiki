@@ -35,8 +35,9 @@ Technologies Used [environment]:
     * to deliver cron messages
 * fail2ban `apt-get install fail2ban` [test/prod]
 * django-pipeline==1.6.8
-* yuglify via npm
-    * `ln -s /usr/bin/nodejs /usr/bin/node` [test/prod]
+* `apt-get install npm`
+    * `npm install yuglify`
+        * `ln -s /usr/bin/nodejs /usr/bin/node` [test/prod]
 
 Devl deployment:
 * // Get \<site packages dir>
