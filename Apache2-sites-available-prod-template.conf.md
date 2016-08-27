@@ -3,7 +3,7 @@
         ServerAlias *.<url> <cloud url> <ip>
         ServerAdmin <email>
 
-        Redirect permanent / https://<url>/
+        Redirect / https://<url>/
     </Virtualhost>
 
     <VirtualHost *:443>
@@ -19,7 +19,7 @@
         RewriteCond %{HTTP_HOST} <ip> [OR]
         RewriteCond %{HTTP_HOST} <cloud url>
         RewriteCond %{HTTPS} =on
-        RewriteRule (.*) https://<url>/ [R=301,L]
+        RewriteRule (.*) https://<url>/ [R,L]
 
         ServerName <url>
         ServerAlias www.<url>
