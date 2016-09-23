@@ -40,9 +40,10 @@
         WSGIScriptAlias / /home/<user>/public_html/<url>/PerfectArchOrthotics/perfect_arch_orthotics/wsgi.py
         WSGIDaemonProcess <url>
         WSGIProcessGroup <url>
+
         <Directory /home/<user>/public_html/<url>/PerfectArchOrthotics/perfect_arch_orthotics>
-        <Files wsgi.py>
-            Require all granted
-        </Files>
+            <Files wsgi.py>
+                Require all granted
+            </Files>
         </Directory>
     </Virtualhost>
